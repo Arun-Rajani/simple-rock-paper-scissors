@@ -1,6 +1,7 @@
 import random
+import time
 def game_again():
-    play_again = input("Do you want to play again say y for yes n for no: ")
+    play_again = input("Do you want to play again enter y for yes and n for no: ")
     if play_again == "y":
         game_decide()
     elif play_again == "n":
