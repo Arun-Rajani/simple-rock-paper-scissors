@@ -1,4 +1,5 @@
 import random
+import time
 def game_again():
     play_again = input("Do you want to play again say y for yes n for no: ")
     if play_again == "y":
@@ -10,6 +11,14 @@ def game_again():
         game_again()
 def game_decide():
     user_choice = input("Enter r for rock, p for paper and s for scissors and then press enter:")
+    print("3")
+    time.sleep(1)
+    print("2")
+    time.sleep(1)
+    print("1")
+    time.sleep(1)
+    print("Go")
+    time.sleep(1)
     possible_choices = ["r", "p", "s"]
     computer_choice = random.choice(possible_choices)
     print(computer_choice)
